@@ -13,7 +13,7 @@
   document.getElementById('joinStyle').disabled = false;
   joinScreen.style.display = "flex";
 
-  const socket = new WebSocket("https://circle-game-5y2k.onrender.com");
+  const socket = new WebSocket("https://circle-game-1.onrender.com");
   let lastMoveSendTime = 0;
   const sendInterval = 100;
   console.log("WebSocket URL:", socket.url);
