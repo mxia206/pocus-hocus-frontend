@@ -1,0 +1,40 @@
+  <!DOCTYPE html>
+  <html lang="en">
+     <head>
+        <meta charset="UTF-8" />
+        <title>Arcane</title>
+        <link rel="stylesheet" href="game.css" id = "gameStyle" disabled = "true"/>
+       <link rel="stylesheet" href="join.css" id = "joinStyle" disabled = "true"/>
+    </head>
+    <div id = "gameScreen">
+      <body class = "game-background">
+        <canvas id="game" width="800" height="800"></canvas>
+        
+        <input id="chatMsg" type="text" placeholder="type ur message"
+  style="position: absolute; bottom: 10px; left: 50%; transform: translateX(-50%);
+         width: 300px; padding: 6px 10px; font-size: 16px;
+         background-color: rgba(50, 50, 50, 0.5); color: white;
+         border: none; border-radius: 6px; outline: none;
+         display: none; z-index: 10;">
+      </body>
+    </div>
+    <div id = "joinScreen">
+      <body class = "join-background">
+        <div class="join-container">
+          <h1>Class Selector</h1>
+          <input id="name-input" type="text" placeholder="Your name..." />
+          <br />
+          <button id="join-btn">Begin</button>
+
+          <div class="class-selector">
+            <img src="https://cdn.glitch.global/f3235319-c44c-4e44-a9a8-ce7e12a797e0/ice-removebg-preview.png?v=1748196574770" class="class-icon ice" data-class="ice" title="Ice" />
+            <img src="https://cdn.glitch.global/f3235319-c44c-4e44-a9a8-ce7e12a797e0/earth-removebg-preview.png?v=1748196580343" class="class-icon earth" data-class="earth" title="Earth" />
+            <img src="https://cdn.glitch.global/f3235319-c44c-4e44-a9a8-ce7e12a797e0/blood-removebg-preview.png?v=1748196602452" class="class-icon blood" data-class="blood" title="Blood" />
+            <img src="https://cdn.glitch.global/f3235319-c44c-4e44-a9a8-ce7e12a797e0/fire-removebg-preview.png?v=1748196587429" class="class-icon fire" data-class="fire" title="Fire" />
+            <img src="https://cdn.glitch.global/b59a5202-115f-4ef3-9f97-61b9ca1a51bc/e19accb4-c016-4b2c-9239-7524fe4cddc3.image.png?v=1748841362969" class="class-icon fire" data-class="lightning" title="Lightning" />
+          </div>
+        </div>
+      </body>
+    </div>
+    <script src="script.js"></script>
+  </html>

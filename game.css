@@ -1,0 +1,11 @@
+body{
+  margin: 0;
+  overflow: hidden;
+  background: #104510;
+}
+canvas {
+  display: block;
+}
+#gameScreen, #joinScreen {
+    display: none;
+}

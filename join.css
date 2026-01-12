@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap');
+
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(to bottom right, #0b0614, #1c0f29);
+      font-family: 'IM Fell English SC', serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .join-container {
+      text-align: center;
+      background: radial-gradient(ellipse at top, #2e2145 0%, #1a0e28 100%);
+      padding: 50px;
+      border-radius: 18px;
+      border: 2px solid #4f337a;
+      box-shadow: 0 0 40px rgba(177, 135, 255, 0.3);
+    }
+
+    h1 {
+      color: #e0d1ff;
+      font-size: 36px;
+      margin-bottom: 25px;
+    }
+
+    input[type="text"] {
+      padding: 12px 20px;
+      width: 250px;
+      font-size: 18px;
+      border-radius: 8px;
+      border: none;
+      background-color: #f4ecff;
+      color: #1a0e28;
+      margin-bottom: 18px;
+      font-family: inherit;
+    }
+
+    input[type="text"]::placeholder {
+      color: #888;
+    }
+
+    button {
+      padding: 10px 26px;
+      font-size: 18px;
+      border: none;
+      border-radius: 8px;
+      background-color: #7c4dff;
+      color: white;
+      cursor: pointer;
+      margin-bottom: 30px;
+      transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #693ee8;
+      box-shadow: 0 0 12px #b896ff;
+    }
+
+    .class-selector {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 15px;
+    }
+
+    .class-icon {
+      width: 90px;
+      height: 90px;
+      object-fit: contain;
+      padding: 10px;
+      border-radius: 12px;
+      border: 2px solid #4f337a;
+      background-color: #1c1329;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s;
+    }
+
+    .class-icon.selected {
+      transform: scale(1.2);
+      box-shadow: 0 0 14px #b896ff;
+      border-color: #b896ff;
+      background-color: #2e1a45;
+    }
+    .class-icon:hover {
+      box-shadow: 0 0 8px rgba(200, 170, 255, 0.5);
+    }
+
+#gameScreen, #joinScreen {
+    display: none;
+}
